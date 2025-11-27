@@ -18,12 +18,10 @@ pub mod myfirstproject {
         init_account.value = new_value;
         Ok(())
     }
-
-
 }
 
 #[derive(Accounts)]
-pub struct Initialize {
+pub struct Initialize<'info> {
     #[account(init, payer = user, space = 9000)]
     pub init: Account<'info, Init>,
     #[account(mut)]
