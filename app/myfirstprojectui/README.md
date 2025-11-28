@@ -1,4 +1,4 @@
-# myfirstprojectui
+# gill-next-tailwind
 
 This is a Next.js app containing:
 
@@ -10,10 +10,10 @@ This is a Next.js app containing:
 
 ### Installation
 
-#### Create an app using this template
+#### Download the template
 
 ```shell
-npx create-solana-dapp@latest -t gh:solana-foundation/templates/gill/myfirstprojectui
+npx create-solana-dapp@latest -t gh:solana-foundation/templates/gill/gill-next-tailwind
 ```
 
 #### Install Dependencies
