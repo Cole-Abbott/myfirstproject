@@ -8,11 +8,14 @@ skip-lint = false
 [programs.localnet]
 myfirstproject = "5g1d396izqzeispeJRY7KygEzNcHGrxficbbc4KMC7e3"
 
+[programs.devnet]
+myfirstproject = "5g1d396izqzeispeJRY7KygEzNcHGrxficbbc4KMC7e3"
+
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
