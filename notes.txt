@@ -1,1 +1,4 @@
 /Users/cole/.config/solana/id.json
+
+export ANCHOR_WALLET=/Users/cole/.config/solana/id.json
+export ANCHOR_PROVIDER_URL=https://api.devnet.solana.com 
